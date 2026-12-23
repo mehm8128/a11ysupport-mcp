@@ -1,0 +1,52 @@
+{
+  "name": "a11ysupport-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that provides assistive technology support data for HTML, ARIA, CSS and SVG features from a11ysupport.io",
+  "type": "module",
+  "license": "MIT",
+  "author": "mehm8128",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mehm8128/a11ysupport-mcp.git"
+  },
+  "homepage": "https://github.com/mehm8128/a11ysupport-mcp",
+  "keywords": [
+    "mcp",
+    "accessibility",
+    "a11y",
+    "screen reader",
+    "a11ysupport"
+  ],
+  "bin": {
+    "a11ysupport-mcp": "./dist/index.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "start": "node dist/index.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "lint": "oxlint src tests --fix",
+    "format": "oxfmt src tests"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@valibot/to-json-schema": "^1.8.1",
+    "valibot": "^1.6.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "tsdown": "^0.23.11",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

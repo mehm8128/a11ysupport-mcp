@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "es2026",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    // Node.js 26 lacks Math.sumPrecise, so es2026.math is excluded.
+    "lib": [
+      "es2025",
+      "es2026.array",
+      "es2026.collection",
+      "es2026.error",
+      "es2026.iterator",
+      "es2026.json",
+      "es2026.typedarrays"
+    ],
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true
+  },
+  "include": ["src", "tests", "tsdown.config.ts"]
+}
